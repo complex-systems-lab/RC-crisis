@@ -6,7 +6,7 @@ authors:
 - family-names: "Jalan"
   given-names: "Sarika"
 title: "RC-crisis"
-version: 1.0.0
+version: 1.1.0
 doi: 10.5281/zenodo.19685739
-date-released: 2026-04-21
+date-released: 2026-06-03
 url: "https://github.com/complex-systems-lab/RC-crisis"
